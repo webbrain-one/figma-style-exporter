@@ -1,3 +1,5 @@
+
+
 # figma-style-exporter
 
 [![CircleCI](https://circleci.com/gh/yuta24/figma-style-exporter.svg?style=svg)](https://circleci.com/gh/yuta24/figma-style-exporter)
@@ -17,7 +19,7 @@
 
 ## Install
 
-### Homevrew
+### Homebrew
 
 ```
 $ brew tap yuta24/homebrew-tap https://github.com/yuta24/homebrew-tap.git
